@@ -1,4 +1,4 @@
-This is current status of how objcTox works with other clients:
+This is current status of how objcTox works with other clients (following applies to latest [audio](https://github.com/Antidote-for-Tox/objcTox/tree/audio) branch):
 
 Client name | Test date | Status
 ---         | ---       | ---
