@@ -5,6 +5,6 @@ Client name | Test date | Status
 objcTox     | 21/07/15  | Perfect sound
 Toxic       | 09/07/15  | Neither side can hear each other.
 SharpTox    | 09/07/15  | Sharptox can hear Antidote fine, however Antidote can not hear well from Sharptox
-uTox        | 28/07/15  | uTox can hear from objcTox. uTox -> objcTox, sounds like a chipmunk noise
+uTox        | 28/07/15  | Perfect
 Antox       |           | *Not tested yet*
 Tox4J       |           | *Not tested yet*
